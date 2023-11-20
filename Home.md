@@ -1,5 +1,5 @@
-# All day every day !
-
+# Semester 1
+## Blok 1
 
 - [Week II](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Week-II)
 
@@ -12,4 +12,6 @@
 
 ***
 
-- [Week ?]()
+## Blok 2
+
+- [Week 2]()
