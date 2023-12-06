@@ -1,13 +1,13 @@
 # Semester 1
 ## Blok 1
 
-- [Week II](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Week-II)
+- [Week 2]()
 
-- [Week III](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Week-III)
+- [Week 3]()
 
-- [Week IV](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Week-IV)
+- [Week 4]()
 
-- [Week V](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Week-V)
+- [Week 5]()
 
 
 ***
