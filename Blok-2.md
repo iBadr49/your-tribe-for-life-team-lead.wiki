@@ -23,6 +23,16 @@ Vandaag heb ik feedback gegeven aan de studenten over de wireflow schets die hen
 > <img width="746" alt="Scherm­afbeelding 2023-12-06 om 10 45 30" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/c83e2230-f602-49ce-a66f-0c89476080d9">
 
 > 08/12
-Vandaag waren Anouk en ik verantwoordelijk voor het geven van feedback aan een groepje eerstejaarsstudenten bestaande uit drie leden. Zij werkten aan het toevoegen van een animatie aan hun website/pagina, en het was onze taak om constructieve feedback te verstrekken.
+
+Vandaag waren Anouk en ik verantwoordelijk voor het geven van feedback aan een groepje eerstejaarsstudenten bestaande uit drie leden. Zij werkten aan het toevoegen van een animatie aan hun website/pagina, en het was onze taak om hen feedback en onze insights te geven.
+
+Zie hieronder onze ingeschoten feedback 
+
+> <img width="746" alt="Scherm­afbeelding 2023-12-08 om 10 24 01" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/6c9baec8-d41c-45d5-a387-777116c2cb3a">
+
+
+> <img width="746" alt="Scherm­afbeelding 2023-12-08 om 10 24 51" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/c646ac34-7b4b-47d8-a61b-dbdfc63a831c">
+
+> <img width="746" alt="Scherm­afbeelding 2023-12-08 om 10 25 14" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/cdfee630-da81-4059-ae5a-d7e52e19c2f0">
 
 
