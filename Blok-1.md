@@ -15,6 +15,7 @@ Ik heb vandaag robin ze code ge-reviewd waar hij een website zit de bouwen voor 
 
 # Week 5
 > 06/10
+
 Vandaag moest ik de client-case html code checken en feedback geven aan een aantal 1st jaars studenten, met behulp van w3c kon ik ook snel wat errors detecteren. 
 
 Ik heb wat issues ingeschoten en ik heb ook mondeling wat feedback gegeven natuurlijk.
