@@ -24,7 +24,7 @@
 
 ## Tips voor Effectieve Feedback 
 
-- [Onderzoek]()
+- [Onderzoek](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Onderzoek)
 
 ***
 
