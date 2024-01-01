@@ -25,3 +25,7 @@
 ## Kampvuur Sessie 
 
 - [Kampvuur Sessie](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Kampvuur-sessie)
+
+## Tips voor Effectieve Feedback 
+
+- [Onderzoek]()
