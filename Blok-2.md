@@ -35,4 +35,9 @@ Zie hieronder onze ingeschoten feedback
 
 > <img width="746" alt="Scherm­afbeelding 2023-12-08 om 10 25 14" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/cdfee630-da81-4059-ae5a-d7e52e19c2f0">
 
+# Week 7
+> 12.01
+
+<img width="746" alt="Scherm­afbeelding 2024-01-12 om 10 13 12" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/0d68691d-d726-4339-b27c-3155508a56e7">
+
 
