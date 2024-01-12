@@ -40,7 +40,15 @@ Zie hieronder onze ingeschoten feedback
 
 Ik heb vandaag feedback gegeven op kalmi zijn website, pas begonnen met het bouwfase -mobile first.
 
+- Contrast
+
 > <img width="746" alt="Scherm­afbeelding 2024-01-12 om 10 13 12" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/0d68691d-d726-4339-b27c-3155508a56e7">
 
+- Caroussel 
+
 > <img width="746" alt="Scherm­afbeelding 2024-01-12 om 10 29 09" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/7f20ac8f-02b0-46a6-923d-904b08b0be52">
+
+- Line height feedback:
+
+> <img width="784" alt="Scherm­afbeelding 2024-01-12 om 10 46 43" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/1f41e9ea-566b-4502-a16a-56f8655b844f">
 
