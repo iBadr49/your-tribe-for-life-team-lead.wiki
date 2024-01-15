@@ -52,3 +52,13 @@ Ik heb vandaag feedback gegeven op kalmi zijn website, pas begonnen met het bouw
 
 > <img width="784" alt="Scherm­afbeelding 2024-01-12 om 10 46 43" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/1f41e9ea-566b-4502-a16a-56f8655b844f">
 
+# Week 8
+> 15.01
+
+- Commits
+
+> <img width="900" alt="Scherm­afbeelding 2024-01-15 om 16 25 11" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/1fecc0c3-de0a-4fcf-8fa9-e0662af8eeb3">
+
+- Carousel
+
+> <img width="900" alt="Scherm­afbeelding 2024-01-15 om 16 25 38" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/84ea0be5-e52f-4e32-b65c-af633cc5a8f2">
