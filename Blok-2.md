@@ -51,7 +51,7 @@ Ik heb vandaag feedback gegeven op kalmi zijn website, pas begonnen met het bouw
 
 - Carousel 
 
-> <img width="646" alt="Scherm­afbeelding 2024-01-12 om 10 29 09" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/7f20ac8f-02b0-46a6-923d-904b08b0be52">
+> <img width="764" alt="Scherm­afbeelding 2024-01-24 om 00 10 04" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/841e12f5-55e2-406c-a5f8-e790c17b3179">
 
 # Week 8
 > 15.01
