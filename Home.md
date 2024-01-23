@@ -18,7 +18,7 @@
 
 - [Week 4](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Blok-2#week-4)
 
-- [Week 7]
+- [Week 7]()
 
 - [Week 8]()
 
