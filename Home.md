@@ -32,11 +32,11 @@
 # Semester 4
 ## Blok 1
 
-- [Week I]()
+- [Week I](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Blok-1-%E2%80%90-S4#week-1)
 
-- [Week VIII]()
+- [Week VIII](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Blok-1-%E2%80%90-S4#week-8)
 
-- [Week IX]()
+- [Week IX](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Blok-1-%E2%80%90-S4#week-9)
 
 
 ***
