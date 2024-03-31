@@ -23,14 +23,20 @@
 - [Week 8]()
 
 
+## Kampvuur Sessie 
+
+- [Kampvuur Sessie](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Kampvuur-sessie)
+
+***
+
 # Semester 4
 ## Blok 1
 
-- [Week ]
+- [Week ]()
 
-- [Week 8]
+- [Week 8]()
 
-- [Week 9]
+- [Week 9]()
 
 
 ***
@@ -40,9 +46,5 @@
 
 - [Onderzoek](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Onderzoek)
 
-***
 
 
-## Kampvuur Sessie 
-
-- [Kampvuur Sessie](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Kampvuur-sessie)
