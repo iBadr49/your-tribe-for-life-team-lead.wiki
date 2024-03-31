@@ -32,11 +32,11 @@
 # Semester 4
 ## Blok 1
 
-- [Week ]()
+- [Week I]()
 
-- [Week 8]()
+- [Week VIII]()
 
-- [Week 9]()
+- [Week IX]()
 
 
 ***
