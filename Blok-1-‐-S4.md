@@ -33,13 +33,13 @@ Vandaag heb ik feedback gegeven aan twee studenten die bezig waren met het bouwe
 
 > <img width="800" alt="Scherm­afbeelding 2024-03-31 om 13 37 06" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/7a539bd6-b691-4fbf-855e-0b988e03a643">
 
-
 ik heb ze ook gevraagd om feedback te geven om mijn visual thinking website en dat hebben ze ook gedaan zie hieronder;
 
 > <img width="800" alt="Scherm­afbeelding 2024-03-31 om 13 35 02" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/94da98e8-20fd-4376-a1c4-7e94aab05055">
 
+> <img width="800" alt="Scherm­afbeelding 2024-04-02 om 10 26 58" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/8351d298-c61a-4318-b735-2426823e0fa6">
 
-# Week 9
+> <img width="800" alt="Scherm­afbeelding 2024-04-02 om 10 27 16" src="https://github.com/iBadr49/your-tribe-for-life-team-lead/assets/112857932/0f31d8cf-68cc-45e8-865d-1b2ce756ec4d">
 
 
 
