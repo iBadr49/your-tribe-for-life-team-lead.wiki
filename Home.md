@@ -39,6 +39,11 @@
 - [Week IX](https://github.com/iBadr49/your-tribe-for-life-team-lead/wiki/Blok-1-%E2%80%90-S4#week-9)
 
 
+## Blok 2
+
+- [Week 16]()
+- [Week 17]()
+
 ***
 
 
